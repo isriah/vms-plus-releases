@@ -6,7 +6,7 @@ This repository hosts the downloads. **[Get the latest version →](../../releas
 
 > Unofficial and not affiliated with *FIRST*. Screenshots use made-up events and volunteers.
 
-![Staffing: the Judge role across Saturday and Sunday, with two people staged for both days](docs/staffing.png)
+![Staffing: the Judge role across Saturday and Sunday, with two people staged for both days](docs/staffing-dark.png)
 
 ## What it does
 
@@ -19,9 +19,9 @@ This repository hosts the downloads. **[Get the latest version →](../../releas
 - **Find any volunteer,** including applicants who were never assigned, whom VMS's own search can't find.
 - **Headcounts** for food (people on site each day) and shirts (different people across events, with sizes).
 
-![Roles: only the roles still short of target](docs/roles.png)
+![Roles: only the roles still short of target](docs/roles-dark.png)
 
-![Find volunteers: partial names match applicants and assigned people across events](docs/find.png)
+![Find volunteers: partial names match applicants and assigned people across events](docs/find-dark.png)
 
 ## Install
 
